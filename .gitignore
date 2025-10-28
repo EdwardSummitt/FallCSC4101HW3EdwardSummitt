@@ -1,0 +1,46 @@
+# Dune build directories
+_build/
+_build*/
+_build.log
+
+# Dune caches (local compilation cache)
+.dune/
+
+# OCaml compiler artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.o
+*.a
+*.annot
+*.cmt
+*.cmti
+*.byte
+*.native
+
+# Top-level executables
+*.exe
+*.out
+
+# Merlin editor support
+.merlin
+
+# OPAM local switch / sandbox
+_opam/
+
+# ocaml-lsp cache
+.lsp/
+
+# Editor-specific junk
+*.swp
+*.swo
+*.bak
+*.tmp
+*~
+.DS_Store
+
+# VSCode / JetBrains / etc.
+.vscode/
+.idea/
